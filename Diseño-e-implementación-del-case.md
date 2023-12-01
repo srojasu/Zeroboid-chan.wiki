@@ -9,3 +9,6 @@
 Link del archivo en Onshape:
 
 https://unal.onshape.com/documents/72449817a7dc6545c7a2d298/w/071a9f412e088f1e20f011d4/e/8c773de24b105e02565738be?renderMode=0&uiState=6569f86a710cab0d558d457b
+
+## **Evidencias de implementación**
+No contamos con evidencias de implementación pues debido a problemas de gestión y recursos no pudimos hacer la impresión 3D.  
