@@ -1,0 +1,3 @@
+## **Problemática:**
+Nosotros queríamos escoger una problemática que nos afectara a todos y a una gran parte de la población, es por esto que nuestro problema surge por experiencia personal de todos los integrantes del grupo, y es muy común en la mayoría de personas: **la mala gestión del tiempo**.
+La gestión del tiempo es un problema común en la vida cotidiana de muchas personas ya sea en el ámbito laboral, académico o personal. La problemática del manejo del tiempo radica en la dificultad que enfrentan las personas para asignar de manera efectiva las horas disponibles a las múltiples tareas y responsabilidades que tienen.
