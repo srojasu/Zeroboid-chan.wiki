@@ -40,3 +40,5 @@ Riesgos:
 + Errores a la hora de ensamblar o crear la PCB.
 
 ## **ROADMAP**
+
+![WhatsApp Image 2023-12-01 at 10 34 37 AM](https://github.com/srojasu/Zeroboid-chan/assets/143129720/8eaf01a6-3010-4fca-8c09-834bf989355d)
