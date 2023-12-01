@@ -5,6 +5,9 @@
 
 ![94d5e3bc-a797-4f2d-b014-84988e027e3f](https://github.com/srojasu/Zeroboid-chan/assets/143129720/3cd5e784-a978-4a61-ade9-17080381aa52)
 
+Los archivos de modelado también se encuentran en el repositorio:
+
+https://github.com/srojasu/Zeroboid-chan/tree/main/Modelado%20Case
 
 Link del archivo en Onshape:
 
