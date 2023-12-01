@@ -1,4 +1,4 @@
-## **PROBLEMÁTICA:**
+## **PROBLEMÁTICA**
 Nosotros queríamos escoger una problemática que nos afectara a todos y a una gran parte de la población, es por esto que nuestro problema surge por experiencia personal de todos los integrantes del grupo, y es muy común en la mayoría de personas: **la mala gestión del tiempo**.
 
 La gestión del tiempo es un problema común en la vida cotidiana de muchas personas ya sea en el ámbito laboral, académico o personal. La causa de esto pueden ser múltiples cosas:
@@ -9,13 +9,13 @@ La gestión del tiempo es un problema común en la vida cotidiana de muchas pers
 
 Si bien es una problemática común sigue siendo perjudicial para nuestra vida laboral, académica y personal, ya que puede generar cansancio, estrés, ansiedad, conflictos personales, entre otros. Además a raíz de esto se pueden generar problemas en nuestra salud ya que por ejemplo el estrés puede traer consigo fatiga, depresión, dolor de cabeza o insomnio.
 
-## **OBJETIVOS:**
+## **OBJETIVOS**
 El principal objetivo de nuestro proyecto es **ayudar a las personas a gestionar de manera efectiva su tiempo**, entre otros objetivos estarían:
 + Aumentar la productividad de las personas.
 + Hacer que las personas tengan un mejor estilo de vida.
 + Disminuir el cansancio y estrés.
 
-## **ALCANSE:**
+## **ALCANSE**
 Objetivos del proyecto: Gestionar de manera efectiva el tiempo.
 
 Recursos:
@@ -37,6 +37,6 @@ Costos:
 Riesgos:
 + Problemas en la buena gestión del proyecto.
 + Daño o mal uso de un componente.
-+ Errores a la hora de ensamblar o crear la pcb.
++ Errores a la hora de ensamblar o crear la PCB.
 
-## **ROADMAP:**
+## **ROADMAP**
