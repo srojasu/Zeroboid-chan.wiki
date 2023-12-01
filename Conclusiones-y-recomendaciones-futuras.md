@@ -1,0 +1,2 @@
+## **Conclusiones**
+El proyecto fue una gran oportunidad para aprender y poner en practica lo aprendido en taller de ingeniería electrónica, el proyecto no salió de la manera esperada sin embargo se pudo trabajar de la mejor manera. 
